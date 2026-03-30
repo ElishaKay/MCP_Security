@@ -68,3 +68,8 @@ Edit or create the file /Users/user/Library/Application Support/Claude/claude_de
   - `source_id` (required): The ID of the source.
 
 
+
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/fr0gger-mcp-security).
+
